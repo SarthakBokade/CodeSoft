@@ -1,0 +1,155 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+body {
+  background: #0e0e11;
+  color: white;
+  overflow-x: hidden;
+}
+
+/* BLOBS */
+.blob {
+  position: absolute;
+  width: 400px;
+  height: 400px;
+  filter: blur(120px);
+  opacity: 0.6;
+}
+
+.blob1 {
+  background: #6a5cff;
+  top: -100px;
+  left: -100px;
+}
+
+.blob2 {
+  background: #00ffd5;
+  bottom: -100px;
+  right: -100px;
+}
+
+/* NAV */
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 10%;
+  position: sticky;
+  top: 0;
+  backdrop-filter: blur(10px);
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  opacity: 0.8;
+}
+
+/* HERO */
+.hero {
+  height: 90vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 4rem;
+  font-weight: 800;
+}
+
+.hero p {
+  opacity: 0.7;
+  margin: 15px 0 30px;
+}
+
+.hero button {
+  background: linear-gradient(135deg, #6a5cff, #00ffd5);
+  border: none;
+  padding: 14px 40px;
+  border-radius: 40px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.hero button:hover {
+  transform: scale(1.08);
+}
+
+/* GLASS CARD */
+.glass {
+  display: flex;
+  gap: 40px;
+  padding: 60px;
+  margin: 80px auto;
+  width: 80%;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(20px);
+}
+
+.about img {
+  width: 180px;
+  border-radius: 50%;
+}
+
+/* SKILLS */
+.skills {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.skill {
+  padding: 15px 30px;
+  border-radius: 30px;
+  background: rgba(255, 255, 255, 0.1);
+  transition: 0.3s;
+}
+
+.skill:hover {
+  background: white;
+  color: black;
+}
+
+/* PROJECTS */
+.projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+  padding: 80px 10%;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 20px;
+  overflow: hidden;
+  transition: 0.4s;
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.card h3 {
+  padding: 20px;
+}
+
+.card:hover {
+  transform: translateY(-15px) scale(1.03);
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 30px;
+  opacity: 0.6;
+}

@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GOAT STORE | Messi x Kohli</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700&family=Teko:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header id="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">GOAT <span class="dot">STORE</span></a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="football.html">Football</a></li>
+                    <li><a href="cricket.html">Cricket</a></li>
+                    <li><a href="#shop" class="btn-nav">Shop Now</a></li>
+                </ul>
+                <div class="burger">
+                    <div class="line1"></div>
+                    <div class="line2"></div>
+                    <div class="line3"></div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <h4 class="fade-in-down">THE COLLECTION</h4>
+            <h1 class="fade-in-left">DEFINE <span class="text-blue">GREATNESS</span>.</h1>
+            <h1 class="fade-in-right">CHASE <span class="text-orange">GLORY</span>.</h1>
+            <p class="fade-in-up">Exclusive gear inspired by the masters of the game.</p>
+            <div class="hero-btns fade-in-up">
+                <a href="football.html" class="btn btn-blue">Explore Football</a>
+                <a href="cricket.html" class="btn btn-orange">Explore Cricket</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="shop" class="section-padding">
+        <div class="container">
+            <div class="section-header hidden">
+                <h2>CHOOSE YOUR LEGEND</h2>
+                <div class="underline"></div>
+            </div>
+            
+            <div class="services-grid">
+                <div class="card card-football hidden delay-100" onclick="location.href='football.html'">
+                    <div class="icon-box blue-icon">
+                        <i class="fas fa-futbol"></i>
+                    </div>
+                    <h3>The LM10 Edition</h3>
+                    <p>Precision boots and kits designed for the playmaker.</p>
+                    <a href="football.html" class="link-blue">Shop Messi <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="card card-cricket hidden delay-200" onclick="location.href='cricket.html'">
+                    <div class="icon-box orange-icon">
+                        <i class="fas fa-baseball-ball"></i>
+                    </div>
+                    <h3>The VK18 Edition</h3>
+                    <p>Aggressive willow and protective gear for the chase master.</p>
+                    <a href="cricket.html" class="link-orange">Shop Kohli <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="card card-training hidden delay-300">
+                    <div class="icon-box white-icon">
+                        <i class="fas fa-dumbbell"></i>
+                    </div>
+                    <h3>Elite Training</h3>
+                    <p>Compression wear and gym essentials to train like a champion.</p>
+                    <a href="#" class="link-white">Shop Training <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about-section section-padding">
+        <div class="container about-wrapper">
+            <div class="about-image hidden">
+                <img src="https://images.unsplash.com/photo-1517466787929-bc90951d0974?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Stadium">
+                <div class="img-badge">EST. 2024</div>
+            </div>
+            <div class="about-text hidden">
+                <h2>BUILT FOR <br> PERFORMANCE</h2>
+                <p>We don't just sell sports gear; we sell a mindset. GOAT STORE provides the equipment you need to perform at your peak.</p>
+                <div class="stats">
+                    <div class="stat counter-box">
+                        <h3 data-target="100">0</h3><span>+</span>
+                        <p>Items</p>
+                    </div>
+                    <div class="stat counter-box">
+                        <h3 data-target="2">0</h3>
+                        <p>Legends</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-col">
+                <h3 class="logo">GOAT <span class="dot">STORE</span></h3>
+                <p>Wear the legacy.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Collections</h4>
+                <ul>
+                    <li><a href="football.html">LM10 Football</a></li>
+                    <li><a href="cricket.html">VK18 Cricket</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Socials</h4>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 GOAT STORE. Level 1 Task 2.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
